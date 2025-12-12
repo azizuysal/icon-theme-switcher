@@ -3,6 +3,7 @@
   "displayName": "Icon Theme Switcher",
   "description": "Automatically switches icon theme based on light/dark color theme",
   "version": "1.0.0",
+  "license": "MIT",
   "publisher": "azizuysal",
   "repository": {
     "type": "git",

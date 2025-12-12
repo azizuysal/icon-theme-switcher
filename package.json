@@ -1,0 +1,51 @@
+{
+  "name": "icon-theme-switcher",
+  "displayName": "Icon Theme Switcher",
+  "description": "Automatically switches icon theme based on light/dark color theme",
+  "version": "1.0.0",
+  "publisher": "azizuysal",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/azizuysal/icon-theme-switcher"
+  },
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes",
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "configuration": {
+      "title": "Icon Theme Switcher",
+      "properties": {
+        "iconThemeSwitcher.lightIconTheme": {
+          "type": "string",
+          "default": "catppuccin-latte",
+          "description": "Icon theme to use with light color themes"
+        },
+        "iconThemeSwitcher.darkIconTheme": {
+          "type": "string",
+          "default": "catppuccin-macchiato",
+          "description": "Icon theme to use with dark color themes"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "package": "vsce package"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.80.0",
+    "@types/node": "^18.0.0",
+    "@vscode/vsce": "^3.0.0",
+    "typescript": "^5.0.0"
+  }
+}

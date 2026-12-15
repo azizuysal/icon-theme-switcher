@@ -35,7 +35,9 @@ function switchIconTheme(themeKind?: vscode.ColorThemeKind) {
     "catppuccin-macchiato"
   );
 
-  const isDark = kind === vscode.ColorThemeKind.Dark;
+  const isDark =
+    kind === vscode.ColorThemeKind.Dark ||
+    kind === vscode.ColorThemeKind.HighContrast;
   const targetIconTheme = isDark ? darkIconTheme : lightIconTheme;
 
   const currentIconTheme = workbenchConfig.get<string>("iconTheme");

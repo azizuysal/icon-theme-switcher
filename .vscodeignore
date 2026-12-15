@@ -1,6 +1,5 @@
-.vscode/**
-node_modules/**
-src/**
-.gitignore
-tsconfig.json
-**/*.map
+**
+!package.json
+!README.md
+!LICENSE
+!out/extension.js

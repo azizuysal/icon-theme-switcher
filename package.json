@@ -1,8 +1,8 @@
 {
   "name": "icon-theme-switcher",
   "displayName": "Icon Theme Switcher",
-  "description": "Automatically switches icon theme based on light/dark color theme",
-  "version": "1.0.0",
+  "description": "Automatically switch VS Code file icons to match light, dark, and high contrast color themes.",
+  "version": "1.0.1",
   "license": "MIT",
   "publisher": "azizuysal",
   "repository": {
@@ -40,13 +40,22 @@
   "scripts": {
     "vscode:prepublish": "npm run compile",
     "compile": "tsc -p ./",
+    "test": "npm run compile && node --test tests/extension.test.cjs",
     "watch": "tsc -watch -p ./",
     "package": "vsce package"
   },
   "devDependencies": {
-    "@types/vscode": "^1.80.0",
     "@types/node": "^18.0.0",
-    "@vscode/vsce": "^3.0.0",
+    "@types/vscode": "^1.80.0",
+    "@vscode/vsce": "^4.1.1",
     "typescript": "^5.0.0"
+  },
+  "overrides": {
+    "@vscode/vsce": {
+      "minimatch": "11.0.13"
+    }
+  },
+  "allowScripts": {
+    "@vscode/vsce-sign": false
   }
 }

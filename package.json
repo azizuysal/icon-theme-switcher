@@ -47,13 +47,8 @@
   "devDependencies": {
     "@types/node": "^18.0.0",
     "@types/vscode": "^1.80.0",
-    "@vscode/vsce": "^4.1.1",
+    "@vscode/vsce": "4.1.2-7",
     "typescript": "^5.0.0"
-  },
-  "overrides": {
-    "@vscode/vsce": {
-      "minimatch": "11.0.13"
-    }
   },
   "allowScripts": {
     "@vscode/vsce-sign": false

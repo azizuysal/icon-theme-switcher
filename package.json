@@ -9,12 +9,27 @@
     "type": "git",
     "url": "https://github.com/azizuysal/icon-theme-switcher"
   },
+  "homepage": "https://github.com/azizuysal/icon-theme-switcher#readme",
+  "bugs": {
+    "url": "https://github.com/azizuysal/icon-theme-switcher/issues"
+  },
+  "keywords": [
+    "icon theme",
+    "file icons",
+    "dark mode",
+    "light mode",
+    "theme switcher"
+  ],
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": true
+    }
+  },
   "engines": {
     "vscode": "^1.80.0"
   },
   "categories": [
-    "Themes",
-    "Other"
+    "Themes"
   ],
   "activationEvents": [
     "onStartupFinished"

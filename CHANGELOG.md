@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [1.0.2]
+
 ### Fixed
 - Only switch `workbench.iconTheme` when the configured icon theme is installed.
 - Ignore empty or `null` icon theme settings.

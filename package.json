@@ -2,7 +2,7 @@
   "name": "icon-theme-switcher",
   "displayName": "Icon Theme Switcher",
   "description": "Automatically switch VS Code file icons to match light, dark, and high contrast color themes.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "license": "MIT",
   "publisher": "azizuysal",
   "repository": {
